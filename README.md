@@ -22,6 +22,10 @@ This repository is the portfolio-level home for my business solutions. It lists 
 
 As the portfolio develops, reusable core systems and solution components may also be maintained here when their reuse is justified. Individual service implementations and their technical documentation are maintained in separate repositories linked from the relevant solution and use-case pages. This keeps the business context and use cases together at portfolio level while allowing each implementation to be documented and maintained independently.
 
+## Documentation lifecycle
+
+The portfolio-wide [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) defines shared change control and cross-repository impact tracking. This repository remains authoritative for portfolio presentation and navigation; see the [portfolio local process guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-services-portfolio.md).
+
 ## Documentation hierarchy
 
 The [AI Enablement Method repository map](https://github.com/fit2grow-DataNinja/ai-enablement-method/blob/main/REPOSITORY-MAP.md) is the authoritative guide to how the governance, readiness, method, project, and portfolio repositories connect.

@@ -36,6 +36,8 @@ In brief, **AI Governance Frameworks**, **AI Organizational Readiness**, and **s
 
 *This inline display copy follows the canonical flowchart in the AI Enablement Method repository. Open the repository map for responsibilities, information flow, and feedback rules.*
 
+*Cross-repository documentation change control is governed separately by the [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle); it is not shown as a stage in this flowchart.*
+
 This portfolio aims to show practical AI enablement informed by governance: each applied solution is presented with its business purpose, implementation evidence, relevant governance review, and limitations. S02 has retrospective EU AI Act and NIST AI RMF reviews, but predates the method and is not presented as a method-led assessment. The A/B testing recreation is in progress, and RAG remains a learning project.
 
 ## Portfolio solutions and use cases
